@@ -1,0 +1,16 @@
+# Relative to this file's directory (configs/).
+# FER2013_split/ is not committed - regenerate it with src/split_dataset.py.
+path: ../FER2013_split
+
+train: train
+val: val
+test: test
+
+names:
+  0: angry
+  1: disgust
+  2: fear
+  3: happy
+  4: neutral
+  5: sad
+  6: surprise

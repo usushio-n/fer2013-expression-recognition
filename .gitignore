@@ -1,0 +1,33 @@
+# ----- Datasets (download separately, never commit) -----
+fer2013/
+FER2013_split/
+datasets/
+data/
+
+# ----- Model weights (kept locally, never committed) -----
+weights/
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# ----- Training outputs -----
+runs/
+models/runs/
+
+# ----- Handoff notes (not part of the published repo) -----
+PROGRESS.md
+
+*.pdf
+
+# ----- Python -----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# ----- IDE / OS -----
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
