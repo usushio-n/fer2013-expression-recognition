@@ -1,5 +1,7 @@
 # FER2013 Expression Recognition with YOLOv8n-cls
 
+English | [中文](README.zh-CN.md)
+
 Facial expression classification on [FER2013](https://www.kaggle.com/datasets/msambare/fer2013)
 using Ultralytics YOLOv8n-cls, plus a small dataset-splitting utility and an
 ONNX export script. This repository keeps the classification code only.
